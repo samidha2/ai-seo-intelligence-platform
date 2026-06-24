@@ -1,0 +1,10 @@
+streamlit
+crawl4ai
+langchain
+langchain-community
+langchain-openai
+sentence-transformers
+scikit-learn
+numpy
+python-dotenv
+pydantic

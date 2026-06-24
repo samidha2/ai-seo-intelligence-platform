@@ -1,0 +1,17 @@
+# Ignore the local virtual environment binaries
+venv/
+.venv/
+Env/
+bin/
+lib/
+
+# Ignore local configuration environment files containing secret API keys
+.env
+
+# Ignore temporary python cache files
+__pycache__/
+*.pyc
+
+# Ignore local output or compilation files
+seo_brief.pdf
+seo_brief.docx
